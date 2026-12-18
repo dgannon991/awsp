@@ -1,0 +1,15 @@
+[package]
+name = "awsp"
+version = "0.1.0"
+edition = "2024"
+description = "Interactive terminal picker for AWS CLI profiles"
+license = "MIT"
+repository = "https://github.com/dgannon991/awsp"
+readme = "README.md"
+keywords = ["aws", "cli", "terminal", "tui"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+ratatui = "0.30.2"
